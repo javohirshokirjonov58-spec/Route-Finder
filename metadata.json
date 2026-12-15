@@ -1,0 +1,6 @@
+{
+  "name": "UniNavigate — University Indoor Navigation System",
+  "description": "Interactive university indoor graph navigation system visualizing BFS and DFS pathfinding across multi-floor campus maps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
